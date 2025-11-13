@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Dashboard</h2>
+    <p>View your wallet balance, recent transactions, and rewards.</p>
+    <!-- Example dashboard widgets -->
+    <div class="dashboard-widgets">
+        <div class="widget">
+            <h3>Wallet Balance</h3>
+            <p>{{ balance }}</p>
+        </div>
+        <div class="widget">
+            <h3>Recent Transactions</h3>
+            <ul>
+                {% for tx in transactions %}
+                <li>{{ tx.date }}: {{ tx.amount }} ZAR to {{ tx.phone_number }} ({{ tx.status }})</li>
+                {% endfor %}
+            </ul>
+        </div>
+        <div class="widget">
+            <h3>Rewards</h3>
+            <p>{{ rewards }}</p>
+        </div>
+    </div>
+{% endblock %}

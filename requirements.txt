@@ -1,0 +1,11 @@
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Flask-WTF==1.2.1
+Flask-Migrate==4.0.5
+africastalking==1.2.7
+requests==2.31.0
+python-dotenv==1.0.0
+gunicorn==21.2.0
+phonenumbers==8.13.25
+Werkzeug==3.0.1

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Verify OTP</h2>
+    <form method="POST" action="/auth/verify-otp">
+        <label for="phone_number">Phone Number:</label>
+        <input type="text" id="phone_number" name="phone_number" required>
+        <br>
+        <label for="otp">OTP Code:</label>
+        <input type="text" id="otp" name="otp" required>
+        <br>
+        <button type="submit">Verify</button>
+    </form>
+    <p>Didn't receive an OTP? <a href="/auth/resend-otp">Resend OTP</a></p>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+    <h2>Watch Ad & Earn</h2>
+    <div class="ad-container">
+        <video width="320" height="240" controls>
+            <source src="/static/ads/sample_ad.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+    <form method="POST" action="/watch_ad/reward">
+        <button type="submit">Claim Reward</button>
+    </form>
+    <p>Earn points by watching ads!</p>
+{% endblock %}
